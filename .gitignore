@@ -1,0 +1,6 @@
+# supplied course files are not redistributed (only external.parquet + the two tables are allowed as data)
+data/
+course/
+cache/
+__pycache__/
+*.log
